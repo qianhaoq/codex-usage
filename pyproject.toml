@@ -1,0 +1,33 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "codex-usage"
+version = "0.1.0"
+description = "Token usage tracker for Codex CLI — like ccusage but for OpenAI Codex"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+keywords = ["openai", "codex", "usage", "tokens", "cli"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Utilities",
+]
+dependencies = []
+
+[project.scripts]
+codex-usage = "codex_usage.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/qianhao02/codex-usage"
+Issues = "https://github.com/qianhao02/codex-usage/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["codex_usage"]
